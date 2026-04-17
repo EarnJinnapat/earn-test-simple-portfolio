@@ -1,73 +1,54 @@
-# React + TypeScript + Vite
+# Data Analyst Portfolio - Jinnapat Earn
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, professional portfolio website designed for a Data Analyst. This project showcases technical skills, problem-solving capabilities, and visual storytelling through a clean, code-inspired aesthetic.
 
-Currently, two official plugins are available:
+## 🚀 Aesthetic & Brand Direction
+- **Theme:** Modern Dark (Technical/Code aesthetic)
+- **Primary Color:** `#0d1117` (Deep Charcoal)
+- **Accent Color:** `#58a6ff` (Neon Cyan/Blue)
+- **Typography:** JetBrains Mono
+- **Interactions:** 
+  - Dynamic typewriter effect for professional roles.
+  - Hover-glow animations for project project cards.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+- **Frontend:** Semantic HTML5, Vanilla CSS3 (Custom Properties), Vanilla JavaScript.
+- **Development Tooling:** Vite (for fast development and bundling).
+- **Deployment:** GitHub Pages.
 
-## React Compiler
+## 📁 Project Structure
+- `portfolio-website/`: Contains the core static assets (HTML, CSS, JS).
+- `src/`: React source files (if using the React version).
+- `public/`: Static assets for the Vite application.
+- `plan/`: Project documentation and implementation roadmap.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 Getting Started
 
-## Expanding the ESLint configuration
+### Local Development
+To run the project locally using Vite:
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+2. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Static Version
+Alternatively, you can open `portfolio-website/index.html` directly in your browser for the pure vanilla version.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 📈 Featured Projects
+1. **Customer Churn Prediction**: Python & SQL-based Machine Learning project.
+2. **E-commerce Sales Dashboard**: Interactive data visualization using Tableau/Excel.
+3. **Healthcare Efficiency Study**: Statistical analysis and case study using R.
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📫 Contact
+- **Name:** Jinnapat Earn
+- **Role:** Data Analyst
+- **Links:** Check the footer of the website for LinkedIn, GitHub, and Email links.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Created with ❤️ for Jinnapat Earn*
