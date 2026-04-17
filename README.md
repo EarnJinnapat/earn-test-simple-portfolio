@@ -41,9 +41,9 @@ To run the project locally using Vite:
 Alternatively, you can open `docs/index.html` directly in your browser for the pure vanilla version.
 
 ## 📈 Featured Projects
-1. **Customer Churn Prediction**: Python & SQL-based Machine Learning project.
-2. **E-commerce Sales Dashboard**: Interactive data visualization using Tableau/Excel.
-3. **Healthcare Efficiency Study**: Statistical analysis and case study using R.
+1. **Regression Analysis Predicting Sales**: Multiple linear regression model for revenue forecasting.
+2. **Churn Modeling & Strategy**: XGBoost classification for customer retention.
+3. **K-Means Marketing Segmentation**: Unsupervised learning for customer persona development.
 
 ## 📫 Contact
 - **Name:** Jinnapat Earn
