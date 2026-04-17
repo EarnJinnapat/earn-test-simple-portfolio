@@ -17,7 +17,7 @@ A modern, professional portfolio website designed for a Data Analyst. This proje
 - **Deployment:** GitHub Pages.
 
 ## 📁 Project Structure
-- `portfolio-website/`: Contains the core static assets (HTML, CSS, JS).
+- `docs/`: Contains the core static assets (HTML, CSS, JS) for GitHub Pages deployment.
 - `src/`: React source files (if using the React version).
 - `public/`: Static assets for the Vite application.
 - `plan/`: Project documentation and implementation roadmap.
@@ -38,7 +38,7 @@ To run the project locally using Vite:
    ```
 
 ### Static Version
-Alternatively, you can open `portfolio-website/index.html` directly in your browser for the pure vanilla version.
+Alternatively, you can open `docs/index.html` directly in your browser for the pure vanilla version.
 
 ## 📈 Featured Projects
 1. **Customer Churn Prediction**: Python & SQL-based Machine Learning project.
